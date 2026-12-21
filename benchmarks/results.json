@@ -1,0 +1,45 @@
+{
+  "env": {
+    "python": "3.13.9",
+    "machine": "arm64",
+    "numpy": "2.3.5"
+  },
+  "mc_paths": 1000000,
+  "bs_batch": 100000,
+  "mc_seconds": {
+    "python": 0.5874545409969869,
+    "numpy": 0.022793124997406267,
+    "numba": 0.05542816700472031,
+    "numba_parallel": 0.014401500004169066
+  },
+  "bs_seconds": {
+    "python": 0.06776816599449376,
+    "numpy": 0.0034546659953775816,
+    "numba": 0.003168707997247111,
+    "numba_parallel": 0.0008189580039470457
+  },
+  "mc_prices": {
+    "python": 10.46447528619534,
+    "numpy": 10.469705428358875,
+    "numba": 10.469933998632904,
+    "numba_parallel": 10.467048813960435
+  },
+  "bs_max_abs_diff_between_impls": 4.263256414560601e-14,
+  "numba_compile_seconds": [
+    1.2569327079982031,
+    0.7736435830011033
+  ],
+  "bs_ref_price": null,
+  "mc_speedup_vs_python": {
+    "python": 1.0,
+    "numpy": 25.773321607451194,
+    "numba": 10.598483997260072,
+    "numba_parallel": 40.79120514022329
+  },
+  "bs_speedup_vs_python": {
+    "python": 1.0,
+    "numpy": 19.616416199183668,
+    "numba": 21.38668695675617,
+    "numba_parallel": 82.7492565771122
+  }
+}
